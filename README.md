@@ -1,13 +1,13 @@
 <h1 align="center">Hi 👋, I'm Albion</h1>
-<h3 align="center">A passionate frontend developer from Norway.</h3>
+<h3 align="center">A passionate frontend developer from Sweden.</h3>
 
-- 🔭 I’m currently working on [a timeline webpage](https://github.com/albiononi/nettside-timeline-to)
+- 🔭 I’m currently working on a bank project made in C#
 
-- 🌱 I’m currently learning **Three.js**
+- 🌱 I’m currently learning **C# and SQL**
 
 - 📫 How to reach me **aldeademiri07@gmail.com**
 
-- ⚡ Fun fact **I am the funny short guy everyone loves.**
+- ⚡ Fun fact **I am social and love video games**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
